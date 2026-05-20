@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+}
+.start_button{
+    height: 70px;
+    width: 70px;
+    border: 2px solid black;
+    border-radius: 50%;
+    color: rgb(0, 255, 0);
+    background-color: rgba(0, 128, 0,0.5);
+    font-size: 18px;
+    position: absolute;
+    left: 70%;
+}
+.stop_button{
+    height: 70px;
+    width: 70px;
+    border: 2px solid black;
+    border-radius: 50%;
+    color: rgb(255, 0, 0);
+    background-color: rgba(255, 0, 0,0.5);
+    font-size: 18px;
+    display: none;
+    position: absolute;
+    left: 70%;
+}
+.lap_button{
+    height: 70px;
+    width: 70px;
+    border: 2px solid black;
+    border-radius: 50%;
+    color: rgb(171, 171, 171);
+    background-color: rgba(128, 128, 128,0.5);
+    font-size: 18px;
+    position: absolute;
+    left: 22%;
+}
+.reset_button{
+    height: 70px;
+    width: 70px;
+    border: 2px solid black;
+    border-radius: 50%;
+    color: rgb(171, 171, 171);
+    background-color: rgba(128, 128, 128,0.5);
+    font-size: 18px;
+    position: absolute;
+    left: 22%;
+    display: none;
+}
+.container{
+    height: 19vh;
+    width: 50%;
+    margin: auto;
+    position: relative;
+    margin-top: 50px;
+}
+.lap_container{
+    border-top:1px solid white;
+    height: 30vh;
+    width: 40%;
+    margin: auto;
+}
+ol{
+    display: flex;
+    flex-direction: column-reverse;
+}
